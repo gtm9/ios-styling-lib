@@ -1,0 +1,17 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "461B8CED-6C2A-4155-B1ED-09609D696D96",
+        "deviceName" : "iPhone 17",
+        "exportedFileName" : "75F8B1FF-A6ED-4AD8-8402-DF7E5029287D.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "SakugaButton-immediate-post-tap_0_CF0244D6-BCA2-4B97-88BB-C0487600507D.png",
+        "timestamp" : 1797204677.129
+      }
+    ],
+    "testIdentifier" : "SakugaButtonDemoUITests/testConfirmButtonRunsAction()",
+    "testIdentifierURL" : "test://com.apple.xcode/SakugaButtonDemo/SakugaButtonDemoUITests/SakugaButtonDemoUITests/testConfirmButtonRunsAction"
+  }
+]

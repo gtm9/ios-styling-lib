@@ -1,0 +1,12 @@
+{
+  "control": "SakugaCheckbox",
+  "device": "iPhone 17",
+  "os": "iOS 27.2",
+  "resultBundle": "/tmp/SakugaCheckbox-final.xcresult",
+  "screenshots": [
+    "SakugaCheckbox-checked.png",
+    "SakugaCheckbox-unchecked.png"
+  ],
+  "test": "SakugaButtonDemoUITests/testCheckboxChecksAndUnchecks()",
+  "status": "passed"
+}

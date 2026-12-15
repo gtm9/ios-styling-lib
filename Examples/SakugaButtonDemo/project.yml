@@ -1,0 +1,34 @@
+name: SakugaButtonDemo
+options:
+  bundleIdPrefix: dev.sakuga
+  deploymentTarget:
+    iOS: "17.0"
+packages:
+  SakugaSwift:
+    path: ../..
+targets:
+  SakugaButtonDemo:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    dependencies:
+      - package: SakugaSwift
+        product: SakugaSwift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.sakuga.button-demo
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.0"
+  SakugaButtonDemoUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - UITests
+    dependencies:
+      - target: SakugaButtonDemo
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.sakuga.button-demo.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.0"
